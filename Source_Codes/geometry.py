@@ -1,5 +1,4 @@
 def polygon_area(points):
-    """Sıralı köşelerden çokgenin alanını döndürür."""
     # Area = |Σ (xᵢ · yᵢ₊₁ − xᵢ₊₁ · yᵢ)| / 2
     n = len(points)
     total = 0
@@ -50,14 +49,14 @@ if __name__ == "__main__":
     assert polygon_area([A, C, B, D]) == 15
     assert polygon_area([(0, 0), (4, 0), (4, 4), (0, 4)]) == 16
     print("polygon_area tests passed")
-    assert orientation((0, 0), (4, 0), (4, 4)) == 1     # sola döner
-    assert orientation((0, 0), (4, 0), (4, -4)) == -1   # sağa döner
-    assert orientation((0, 0), (4, 0), (8, 0)) == 0     # aynı doğru
+    assert orientation((0, 0), (4, 0), (4, 4)) == 1     
+    assert orientation((0, 0), (4, 0), (4, -4)) == -1 
+    assert orientation((0, 0), (4, 0), (8, 0)) == 0     
     print("orientation tests passed")
-    assert segments_intersect((0, 0), (4, 4), (0, 4), (4, 0)) == True    # X şekli
-    assert segments_intersect((0, 0), (4, 0), (0, 2), (4, 2)) == False   # paralel
-    assert segments_intersect((0, 0), (4, 0), (2, 1), (2, 5)) == False   # T, değmiyor
-    assert segments_intersect((0, 0), (4, 0), (2, -1), (2, 5)) == True   # birini dik kesiyor
+    assert segments_intersect((0, 0), (4, 4), (0, 4), (4, 0)) == True    
+    assert segments_intersect((0, 0), (4, 0), (0, 2), (4, 2)) == False  
+    assert segments_intersect((0, 0), (4, 0), (2, 1), (2, 5)) == False  
+    assert segments_intersect((0, 0), (4, 0), (2, -1), (2, 5)) == True   
     print("segments_intersect tests passed")
     # Set A: square
     P, Q, R, S = (0, 0), (4, 0), (4, 4), (0, 4)
