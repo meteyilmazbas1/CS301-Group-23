@@ -1,0 +1,28 @@
+Brute Force Running Time
+========================
+
++----+------------+----------+-------------------------+--------+
+| n  | Candidates | Mean (s) | Min - Max (s)           | Growth |
++----+------------+----------+-------------------------+--------+
+|  5 |         24 | 0.000087 | 0.000079 - 0.000112     |   -    |
+|  6 |        120 | 0.000403 | 0.000395 - 0.000414     |  4.6x  |
+|  7 |        720 | 0.003099 | 0.002696 - 0.004008     |  7.7x  |
+|  8 |      5,040 | 0.023945 | 0.022515 - 0.024863     |  7.7x  |
+|  9 |     40,320 | 0.164494 | 0.160694 - 0.168125     |  6.9x  |
+| 10 |    362,880 | 1.558683 | 1.514660 - 1.637315     |  9.5x  |
+| 11 |  3,628,800 | 14.249017| 14.207829 - 14.285917   |  9.1x  |
++----+------------+----------+-------------------------+--------+
+
+Candidates = (n-1)!   Growth = mean time / mean time of previous n
+
+Setup: Python 3.14, random points from generator.py (seed = 1),
+5 repeated measurements per n, timed with time.perf_counter().
+
+Notes:
+- Expected growth is about 7x to 12x per step (n^2 / (n-1)). For n >= 9 the
+  measured growth (6.9x, 9.5x, 9.1x) is lower than expected, which is consistent
+  with IsSimple stopping at the first crossing it finds.
+- Times for n = 5 and 6 are very small, so their growth values are noisy.
+- A single earlier measurement gave 36.8 s for n = 11, probably caused by
+  background load. This is why repeated measurements are used.
+- n = 12 would take several minutes, so the quality experiments use n up to 10(or 11 with fewer instances).

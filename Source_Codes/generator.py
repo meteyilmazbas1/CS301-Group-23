@@ -6,11 +6,11 @@ def generate_points(n, seed=None, max_coord=1000):
     points = []
     while len(points) < n:
         x = rng.uniform(0, max_coord)
-        y = rng.uniform(0, max_coord)
+        y = rng.uniform(0, max_coord) # O(n)
         p = (x, y)
         if p not in seen:
             seen.add(p)
-            points.append(p)
+            points.append(p) # O(n)
     return points
 
 
