@@ -1,0 +1,32 @@
+python functional_test.py -v  (branch coverage of heuristic.py measured with coverage.py)
+
+test_B01_fewer_than_three_points (__main__.BlackBox.test_B01_fewer_than_three_points) ... ok
+test_B02_duplicate_points (__main__.BlackBox.test_B02_duplicate_points) ... ok
+test_B03_all_points_collinear (__main__.BlackBox.test_B03_all_points_collinear) ... ok
+test_B04_triangle (__main__.BlackBox.test_B04_triangle) ... ok
+test_B05_one_interior_point (__main__.BlackBox.test_B05_one_interior_point) ... ok
+test_B06_convex_position (__main__.BlackBox.test_B06_convex_position) ... ok
+test_B07_collinear_prefix (__main__.BlackBox.test_B07_collinear_prefix) ... ok
+test_B08_equal_x_coordinates (__main__.BlackBox.test_B08_equal_x_coordinates) ... ok
+test_B09_negative_coordinates (__main__.BlackBox.test_B09_negative_coordinates) ... ok
+test_B10_square_grids (__main__.BlackBox.test_B10_square_grids) ... ok
+test_B11_random_points (__main__.BlackBox.test_B11_random_points) ... ok
+test_B12_random_grid_points (__main__.BlackBox.test_B12_random_grid_points) ... ok
+test_B13_never_better_than_brute_force (__main__.BlackBox.test_B13_never_better_than_brute_force) ... ok
+test_B14_input_order_and_input_list (__main__.BlackBox.test_B14_input_order_and_input_list) ... ok
+test_W01_touches_edge_starting_at_a (__main__.WhiteBox.test_W01_touches_edge_starting_at_a) ... ok
+test_W02_touches_collinear_edge (__main__.WhiteBox.test_W02_touches_collinear_edge) ... ok
+test_W03_touches_general_edge (__main__.WhiteBox.test_W03_touches_general_edge) ... ok
+test_W04_can_insert (__main__.WhiteBox.test_W04_can_insert) ... ok
+test_W05_sweep (__main__.WhiteBox.test_W05_sweep) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 10.642s
+
+OK
+
+Name           Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------
+heuristic.py      86      6     44      2    94%   77, 106-110
+----------------------------------------------------------
+TOTAL             86      6     44      2    94%
