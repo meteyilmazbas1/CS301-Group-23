@@ -1,11 +1,9 @@
-"""Quality of the heuristic: ratio = heuristic area / optimal area."""
 import csv
 import os
 from generator import generate_points
 from brute_force import brute_force
-from heuristic import heuristic
 from geometry import is_simple
-
+from heuristic import heuristic
 N_VALUES = range(5, 11)
 INSTANCES = 30
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "Experiment_Results", "quality_results.csv")
