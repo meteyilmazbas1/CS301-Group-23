@@ -3,4 +3,5 @@ __pycache__/
 *.zip
 CS301_HW*.pdf
 CS301_Syllabus.pdf
-Assignment*.pdf~$*
+Assignment*.pdf
+~$*
